@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Configuration status="WARN">
+
+    <!-- ========= PROPERTIES ========= -->
+    <!-- Define a reusable variable 'basePath' to store log file directory -->
+    <Properties>
+        <Property name="basePath">./logs</Property>
+    </Properties>
+
+    <!-- ========= APPENDERS ========= -->
+    <!-- Appenders define WHERE the logs will be written (console, file, DB, etc.) -->
+    <Appenders>
+
+        <!-- Console Appender: Prints logs on the console (System.out) -->
+        <Console name="Console" target="SYSTEM_OUT">
+            <!-- Log format: timestamp | thread | log level | logger name | message -->
+            <PatternLayout pattern="%d{HH:mm:ss.SSS} [%t] %-5level %logger{36} - %msg%n" />
+        </Console>
+
+        <!-- Rolling File Appender: Writes logs into a file and rolls over automatically -->
+        <RollingFile 
+            name="File" 
+            fileName="${basePath}/automation.log" 
+            filePattern="${basePath}/automation-%d{yyyy-MM-dd}.log">
+
+            <!-- Log format (same as console) -->
+            <PatternLayout pattern="%d{HH:mm:ss.SSS} [%t] %-5level %logger{36} - %msg%n" />
+
+            <!-- Trigger new log file when size exceeds 5000 bytes (~5 KB) -->
+            <SizeBasedTriggeringPolicy size="5000" />
+        </RollingFile>
+
+    </Appenders>
+
+    <!-- ========= LOGGERS ========= -->
+    <!-- Loggers define WHAT to log and HOW detailed the logs should be -->
+    <Loggers>
+
+        <!-- Root Logger: Applies to the whole application -->
+        <!-- level="debug" means it will log DEBUG, INFO, WARN, ERROR, FATAL -->
+        <Root level="Debug">
+            <!-- Attach both console and file appenders -->
+            <AppenderRef ref="Console" />
+            <AppenderRef ref="File" />
+        </Root>
+
+    </Loggers>
+
+</Configuration>

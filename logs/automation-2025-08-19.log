@@ -1,0 +1,50 @@
+20:17:41.587 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+20:17:41.599 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+20:17:41.601 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+20:17:41.602 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+20:17:41.609 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+20:17:41.609 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+20:17:41.612 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+20:17:41.613 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+20:17:41.619 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+20:17:41.619 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+20:17:41.620 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+20:17:41.621 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+20:17:41.625 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+20:17:41.626 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 1 ms.
+20:17:41.630 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+20:17:41.630 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+20:17:41.630 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+20:17:41.631 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+20:17:41.649 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\hp\AppData\Local\Temp\testng-eclipse-2079110960\testng-customsuite.xml
+
+20:17:41.696 [main] INFO  org.testng.internal.Utils - [Utils] DynamicGraphHelper.createDynamicGraph() took 12 ms.
+20:17:42.280 [main] INFO  org.testng.internal.Utils - [TestNG] Time taken by org.testng.reporters.jq.Main@649f2009: 246 ms
+20:17:42.319 [main] INFO  org.testng.internal.Utils - [TestNG] Time taken by org.testng.reporters.FailedReporter@70e0accd: 39 ms
+20:17:42.355 [main] INFO  org.testng.internal.Utils - [TestNG] Time taken by org.testng.reporters.XMLReporter@210386e0: 36 ms
+20:17:42.377 [main] INFO  org.testng.internal.Utils - [TestNG] Time taken by org.testng.reporters.EmailableReporter2@52eacb4b: 21 ms
+20:17:42.395 [main] INFO  org.testng.internal.Utils - [TestNG] Time taken by org.testng.reporters.JUnitReportReporter@29539e36: 18 ms
+20:17:42.396 [main] INFO  org.testng.internal.Utils - [TestNG] Time taken by org.testng.internal.ExitCodeListener@32f61a31: 0 ms
+21:14:28.378 [main] DEBUG org.testng.TestNG - suiteXmlPath: "C:\Automation\selenium-java-4.25.0\OpenCartv1.0\grouping.xml"
+21:14:29.753 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Automation\selenium-java-4.25.0\OpenCartv1.0\grouping.xml
+
+21:14:39.014 [main] INFO  testCases.TC001_AccountRegistrationTest - ***** Starting TC001_AccountRegistrationTest *****
+21:14:39.981 [main] INFO  testCases.TC001_AccountRegistrationTest - ***** Clicked on MyAccount link *****
+21:14:41.143 [main] INFO  testCases.TC001_AccountRegistrationTest - ***** Clicked on Register Link *****
+21:14:41.167 [main] INFO  testCases.TC001_AccountRegistrationTest - ***** Providing Customer Details *****
+21:14:43.858 [main] INFO  testCases.TC001_AccountRegistrationTest - ***** Validating Expected Message *****
+21:14:43.942 [main] INFO  testCases.TC001_AccountRegistrationTest - ***** Finished TC001_AccountRegistrationTest *****
+21:14:48.018 [main] INFO  testCases.TC002_LoginTest - ***** Starting TC002_LoginTest *****
+21:14:51.068 [main] INFO  testCases.TC002_LoginTest - ***** Finished TC002_LoginTest *****
+21:34:36.681 [main] DEBUG org.testng.TestNG - suiteXmlPath: "C:\Automation\selenium-java-4.25.0\OpenCartv1.0\grouping.xml"
+21:34:37.651 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Automation\selenium-java-4.25.0\OpenCartv1.0\grouping.xml
+
+21:34:59.384 [main] INFO  testCases.TC001_AccountRegistrationTest - ***** Starting TC001_AccountRegistrationTest *****
+21:35:00.468 [main] INFO  testCases.TC001_AccountRegistrationTest - ***** Clicked on MyAccount link *****
+21:35:01.356 [main] INFO  testCases.TC001_AccountRegistrationTest - ***** Clicked on Register Link *****
+21:35:01.372 [main] INFO  testCases.TC001_AccountRegistrationTest - ***** Providing Customer Details *****
+21:35:08.435 [main] INFO  testCases.TC001_AccountRegistrationTest - ***** Validating Expected Message *****
+21:35:08.660 [main] INFO  testCases.TC001_AccountRegistrationTest - ***** Finished TC001_AccountRegistrationTest *****

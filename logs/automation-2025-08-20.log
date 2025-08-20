@@ -1,0 +1,55 @@
+13:24:01.233 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+13:24:01.249 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+13:24:01.268 [main] DEBUG org.apache.poi.ooxml.POIXMLFactory - using default POIXMLDocumentPart for http://schemas.microsoft.com/office/2017/10/relationships/person
+13:29:38.385 [main] DEBUG org.testng.TestNG - suiteXmlPath: "C:\Automation\selenium-java-4.25.0\OpenCartv1.0\master.xml"
+13:29:39.096 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Automation\selenium-java-4.25.0\OpenCartv1.0\master.xml
+
+13:31:46.832 [main] DEBUG org.testng.TestNG - suiteXmlPath: "C:\Automation\selenium-java-4.25.0\OpenCartv1.0\master.xml"
+13:31:47.389 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Automation\selenium-java-4.25.0\OpenCartv1.0\master.xml
+
+13:34:11.925 [main] DEBUG org.testng.TestNG - suiteXmlPath: "C:\Automation\selenium-java-4.25.0\OpenCartv1.0\crossbrowserTesting.xml"
+13:34:12.523 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Automation\selenium-java-4.25.0\OpenCartv1.0\crossbrowserTesting.xml
+
+14:27:26.893 [main] DEBUG org.testng.TestNG - suiteXmlPath: "C:\Automation\selenium-java-4.25.0\OpenCartv1.0\master.xml"
+14:27:27.446 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Automation\selenium-java-4.25.0\OpenCartv1.0\master.xml
+
+14:31:50.793 [main] DEBUG org.testng.TestNG - suiteXmlPath: "C:\Automation\selenium-java-4.25.0\OpenCartv1.0\master.xml"
+14:31:51.383 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Automation\selenium-java-4.25.0\OpenCartv1.0\master.xml
+
+14:42:12.872 [main] DEBUG org.testng.TestNG - suiteXmlPath: "C:\Automation\selenium-java-4.25.0\OpenCartv1.0\master.xml"
+14:42:13.821 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Automation\selenium-java-4.25.0\OpenCartv1.0\master.xml
+
+14:42:25.657 [main] INFO  testCases.TC001_AccountRegistrationTest - ***** Starting TC001_AccountRegistrationTest *****
+14:42:26.536 [main] INFO  testCases.TC001_AccountRegistrationTest - ***** Clicked on MyAccount link *****
+14:42:27.254 [main] INFO  testCases.TC001_AccountRegistrationTest - ***** Clicked on Register Link *****
+14:42:27.289 [main] INFO  testCases.TC001_AccountRegistrationTest - ***** Providing Customer Details *****
+14:42:29.230 [main] INFO  testCases.TC001_AccountRegistrationTest - ***** Validating Expected Message *****
+14:42:29.310 [main] INFO  testCases.TC001_AccountRegistrationTest - ***** Finished TC001_AccountRegistrationTest *****
+14:42:33.592 [main] INFO  testCases.TC002_LoginTest - ***** Starting TC002_LoginTest *****
+14:42:36.449 [main] INFO  testCases.TC002_LoginTest - ***** Finished TC002_LoginTest *****
+18:30:49.704 [main] DEBUG org.testng.TestNG - suiteXmlPath: "C:\Automation\selenium-java-4.25.0\OpenCartv1.0\master.xml"
+18:31:17.042 [main] INFO  testCases.TC001_AccountRegistrationTest - ***** Starting TC001_AccountRegistrationTest *****
+18:31:17.924 [main] INFO  testCases.TC001_AccountRegistrationTest - ***** Clicked on MyAccount link *****
+18:31:18.901 [main] INFO  testCases.TC001_AccountRegistrationTest - ***** Clicked on Register Link *****
+18:31:18.942 [main] INFO  testCases.TC001_AccountRegistrationTest - ***** Providing Customer Details *****
+18:31:21.710 [main] INFO  testCases.TC001_AccountRegistrationTest - ***** Validating Expected Message *****
+18:31:21.785 [main] INFO  testCases.TC001_AccountRegistrationTest - ***** Finished TC001_AccountRegistrationTest *****
+18:31:25.836 [main] INFO  testCases.TC002_LoginTest - ***** Starting TC002_LoginTest *****
+18:31:28.727 [main] INFO  testCases.TC002_LoginTest - ***** Finished TC002_LoginTest *****
+18:51:27.880 [main] DEBUG org.testng.TestNG - suiteXmlPath: "C:\Automation\selenium-java-4.25.0\OpenCartv1.0\master.xml"
+18:51:41.113 [main] INFO  testCases.TC001_AccountRegistrationTest - ***** Starting TC001_AccountRegistrationTest *****
+18:51:42.863 [main] INFO  testCases.TC001_AccountRegistrationTest - ***** Clicked on MyAccount link *****
+18:51:44.399 [main] INFO  testCases.TC001_AccountRegistrationTest - ***** Clicked on Register Link *****
+18:51:44.404 [main] INFO  testCases.TC001_AccountRegistrationTest - ***** Providing Customer Details *****
+18:51:47.274 [main] INFO  testCases.TC001_AccountRegistrationTest - ***** Validating Expected Message *****
+18:51:47.360 [main] INFO  testCases.TC001_AccountRegistrationTest - ***** Finished TC001_AccountRegistrationTest *****
+18:51:54.384 [main] INFO  testCases.TC002_LoginTest - ***** Starting TC002_LoginTest *****
+18:51:57.658 [main] INFO  testCases.TC002_LoginTest - ***** Finished TC002_LoginTest *****
+19:06:50.373 [main] DEBUG org.testng.TestNG - suiteXmlPath: "C:\Automation\selenium-java-4.25.0\OpenCartv1.0\master.xml"
+19:06:59.186 [main] INFO  testCases.TC001_AccountRegistrationTest - ***** Starting TC001_AccountRegistrationTest *****

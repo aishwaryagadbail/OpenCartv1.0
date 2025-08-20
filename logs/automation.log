@@ -1,0 +1,7 @@
+19:06:59.946 [main] INFO  testCases.TC001_AccountRegistrationTest - ***** Clicked on MyAccount link *****
+19:07:01.234 [main] INFO  testCases.TC001_AccountRegistrationTest - ***** Clicked on Register Link *****
+19:07:01.251 [main] INFO  testCases.TC001_AccountRegistrationTest - ***** Providing Customer Details *****
+19:07:10.203 [main] INFO  testCases.TC001_AccountRegistrationTest - ***** Validating Expected Message *****
+19:07:10.362 [main] INFO  testCases.TC001_AccountRegistrationTest - ***** Finished TC001_AccountRegistrationTest *****
+19:07:23.162 [main] INFO  testCases.TC002_LoginTest - ***** Starting TC002_LoginTest *****
+19:07:29.080 [main] INFO  testCases.TC002_LoginTest - ***** Finished TC002_LoginTest *****
